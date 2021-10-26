@@ -22,6 +22,7 @@ Ik ga data fetchen uit de json file zodat ik deze vervolgens op kan schonen.
 ### Wat heb ik gedaan?
 * Ik heb data gefetched uit de json file.
 * Ik heb verdere benodigde extensies gedownload om de data te kunnen fetchen en het programmeren makkelijker te maken.
+* Ik heb keys(de vragen) afgbeeld in een lijst in de console.
 
 ### Wat ga ik morgen doen?
 * functions zoeken en eigen maken die de dataset kunnen opschonen.
