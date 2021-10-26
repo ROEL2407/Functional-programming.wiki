@@ -25,3 +25,4 @@ Ik ga data fetchen uit de json file zodat ik deze vervolgens op kan schonen.
 
 ### Wat ga ik morgen doen?
 * functions zoeken en eigen maken die de dataset kunnen opschonen.
+* Manier zoeken om keys (de vragen) aan te kunnen passen naar iets versimpelde namen.
