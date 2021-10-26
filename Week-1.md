@@ -17,7 +17,7 @@ Ik ga data fetchen uit de json file zodat ik deze vervolgens op kan schonen.
 
 <hr />
 
-## Dag 1 (25-10-2021)
+## Dag 2 (26-10-2021)
 
 ### Wat heb ik gedaan?
 * Ik heb data gefetched uit de json file.
