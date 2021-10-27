@@ -1,3 +1,5 @@
+[Home](https://github.com/ROEL2407/Functional-programming/wiki)
+
 ## Week 1
 
 [Dag 1](https://github.com/ROEL2407/Functional-programming/wiki/Dag-1-(25-10-2021))<br />
