@@ -9,4 +9,5 @@
 [Dag 5](https://github.com/ROEL2407/Functional-programming/wiki/Dag-5-(29-10-2021))
 
 ## Week 2
-[Dag 6](https://github.com/ROEL2407/Functional-programming/wiki/Dag-6-(1-11-2021))
+[Dag 6](https://github.com/ROEL2407/Functional-programming/wiki/Dag-6-(1-11-2021))<br />
+[Dag 7](https://github.com/ROEL2407/Functional-programming/wiki/Dag-7-(02-11-2021))
