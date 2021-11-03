@@ -1,5 +1,5 @@
-##🏠 [Home](https://github.com/ROEL2407/Functional-programming/wiki)
-##📋 Project
+## 🏠 [Home](https://github.com/ROEL2407/Functional-programming/wiki)
+## 📋 Project
 [Concept]()
 [Workflow]()
 [Peer review]()
