@@ -1,6 +1,6 @@
 ## 🏠 [Home](https://github.com/ROEL2407/Functional-programming/wiki)
 ## 📋 Project
-[Concept]()<br />
+[Doel]()<br />
 [Workflow]()<br />
 [Peer review]()<br />
 [Rubric]()
