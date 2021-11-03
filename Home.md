@@ -3,7 +3,6 @@
 In deze wiki houd ik kort en bondig bij wat ik op de dag gedaan heb en wat ik de volgende dag ga doen. Ook zal ik aangeven waarom ik sommige dingen verzet heb naar de volgende dag door sommige redenen.
 
 Ook kunt u de volgende punten in deze wiki vinden:
-## 🏠 [Home](https://github.com/ROEL2407/Functional-programming/wiki)
 ## 📋 Project
 [Doel]()<br />
 [Concept]()<br />
