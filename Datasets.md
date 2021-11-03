@@ -1,0 +1,1 @@
+Voor dit project heb ik twee datasets gebruikt. 1 dataset om het cleanen te begrijpen
