@@ -22,3 +22,7 @@ Dag 10: Eindbeoordeling
 ## 🧹 Data cleaning
 [Dataset]()<br />
 ## 🎓 Research
+[Functional Programming]()<br />
+[forEach]()
+
+
