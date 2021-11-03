@@ -10,4 +10,7 @@
 
 ## Week 2
 [Dag 6](https://github.com/ROEL2407/Functional-programming/wiki/Dag-6-(1-11-2021))<br />
-[Dag 7](https://github.com/ROEL2407/Functional-programming/wiki/Dag-7-(02-11-2021))
+[Dag 7](https://github.com/ROEL2407/Functional-programming/wiki/Dag-7-(02-11-2021))<br />
+[Dag 8](https://github.com/ROEL2407/Functional-programming/wiki/Dag-8-(03-11-2021))<br />
+[Dag 9]()<br />
+Dag 10: Eindbeoordeling
