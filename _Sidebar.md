@@ -1,11 +1,11 @@
 ## 🏠 [Home](https://github.com/ROEL2407/Functional-programming/wiki)
 ## 📋 Project
-[Concept]()
-[Workflow]()
-[Peer review]()
+[Concept]()<br />
+[Workflow]()<br />
+[Peer review]()<br />
 [Rubric]()
 
-##🗓 Logboek
+## 🗓 Logboek
 
 ### Week 1
 [Dag 1](https://github.com/ROEL2407/Functional-programming/wiki/Dag-1-(25-10-2021))<br />
