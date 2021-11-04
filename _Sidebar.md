@@ -4,7 +4,7 @@
 [Concept]()<br />
 [Proces](https://github.com/ROEL2407/Functional-programming/wiki/Proces)<br />
 [Peer review](https://github.com/ROEL2407/Functional-programming/wiki/Peer-review)<br />
-[Rubric]()
+[Rubric](https://github.com/ROEL2407/Functional-programming/wiki/Rubric)
 
 ## 🗓 Logboek
 ### Week 1
