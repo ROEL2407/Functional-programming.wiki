@@ -2,7 +2,7 @@
 ## 📋 Project
 [Doel]()<br />
 [Concept]()<br />
-[Workflow]()<br />
+[Proces](https://github.com/ROEL2407/Functional-programming/wiki/Proces)<br />
 [Peer review]()<br />
 [Rubric]()
 
