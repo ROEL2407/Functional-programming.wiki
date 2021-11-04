@@ -1,10 +1,10 @@
 ## 🏠 [Home](https://github.com/ROEL2407/Functional-programming/wiki)
 ## 📋 Project
 [Doel](https://github.com/ROEL2407/Functional-programming/wiki/Doel)<br />
-[Concept]()<br />
 [Proces](https://github.com/ROEL2407/Functional-programming/wiki/Proces)<br />
 [Peer review](https://github.com/ROEL2407/Functional-programming/wiki/Peer-review)<br />
-[Rubric](https://github.com/ROEL2407/Functional-programming/wiki/Rubric)
+[Rubric](https://github.com/ROEL2407/Functional-programming/wiki/Rubric)<br />
+[Wat had ik nog willen maken?](https://github.com/ROEL2407/Functional-programming/wiki/Wat-had-ik-nog-willen-maken%3F)
 
 ## 🗓 Logboek
 ### Week 1
