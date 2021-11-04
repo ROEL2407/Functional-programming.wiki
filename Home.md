@@ -27,3 +27,6 @@ Dag 10: Eindbeoordeling
 
 ## 🧹 Data ophalen en cleanen
 [Datasets en functies](https://github.com/ROEL2407/Functional-programming/wiki/Datasets)
+
+## 🎓 Research
+[Functional Programming](https://github.com/ROEL2407/Functional-programming/wiki/Functional-Programming)
