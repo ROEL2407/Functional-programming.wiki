@@ -5,5 +5,5 @@ Functional Programming gebruikt geen loops. Hierbij moet je denken aan een for o
 
 Binnen Functional Programming wordt er alleen gebruik gemaakt van pure functies. Hiermee bedoel ik dat er allen functies mogen zijn in je code die specifiek 1 ding doen bijvoorbeeld het totaal aan stats ophalen. Hierdoor voorkom je dat als je code op een bepaald punt breekt, je niet een waterval effect krijgt als het ware waarbij andere functies ook breken.
 
-Bron:
+Bron:<br />
 Banz Feed, M. (z.d.). An introduction to functional programming in JavaScript. Opensource.Com. Geraadpleegd op 30 oktober 2021, van https://opensource.com/article/17/6/functional-javascript
