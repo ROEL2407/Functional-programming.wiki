@@ -26,6 +26,4 @@ Ook kunt u de volgende punten in deze wiki vinden:
 Dag 10: Eindbeoordeling
 
 ## 🧹 Data ophalen en cleanen
-[Datasets](https://github.com/ROEL2407/Functional-programming/wiki/Datasets)<br />
-## 🎓 Research
-[Functional Programming]()
+[Datasets](https://github.com/ROEL2407/Functional-programming/wiki/Datasets)
