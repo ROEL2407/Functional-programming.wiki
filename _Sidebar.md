@@ -20,10 +20,9 @@
 [Dag 9]()<br />
 Dag 10: Eindbeoordeling
 
-## 🧹 Data cleaning
-[Dataset]()<br />
+## 🧹 Data ophalen en cleanen
+[Datasets](https://github.com/ROEL2407/Functional-programming/wiki/Datasets)<br />
 ## 🎓 Research
 [Functional Programming]()<br />
-[forEach]()
 
 
