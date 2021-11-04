@@ -3,12 +3,13 @@
 In deze wiki houd ik kort en bondig bij wat ik op de dag gedaan heb en wat ik de volgende dag ga doen. Ook zal ik aangeven waarom ik sommige dingen verzet heb naar de volgende dag door sommige redenen.
 
 Ook kunt u de volgende punten in deze wiki vinden:
+## 🏠 [Home](https://github.com/ROEL2407/Functional-programming/wiki)
 ## 📋 Project
-[Doel]()<br />
-[Concept]()<br />
-[Workflow]()<br />
-[Peer review]()<br />
-[Rubric]()
+[Doel](https://github.com/ROEL2407/Functional-programming/wiki/Doel)<br />
+[Proces](https://github.com/ROEL2407/Functional-programming/wiki/Proces)<br />
+[Peer review](https://github.com/ROEL2407/Functional-programming/wiki/Peer-review)<br />
+[Rubric](https://github.com/ROEL2407/Functional-programming/wiki/Rubric)<br />
+[Wat had ik nog willen maken?](https://github.com/ROEL2407/Functional-programming/wiki/Wat-had-ik-nog-willen-maken%3F)
 
 ## 🗓 Logboek
 ### Week 1
@@ -21,13 +22,10 @@ Ook kunt u de volgende punten in deze wiki vinden:
 [Dag 6](https://github.com/ROEL2407/Functional-programming/wiki/Dag-6-(1-11-2021))<br />
 [Dag 7](https://github.com/ROEL2407/Functional-programming/wiki/Dag-7-(02-11-2021))<br />
 [Dag 8](https://github.com/ROEL2407/Functional-programming/wiki/Dag-8-(03-11-2021))<br />
-[Dag 9]()<br />
+[Dag 9](https://github.com/ROEL2407/Functional-programming/wiki/Dag-9-(04-11-2021))<br />
 Dag 10: Eindbeoordeling
 
-## 🧹 Data cleaning
-[Dataset]()<br />
+## 🧹 Data ophalen en cleanen
+[Datasets](https://github.com/ROEL2407/Functional-programming/wiki/Datasets)<br />
 ## 🎓 Research
-[Functional Programming]()<br />
-[forEach]()
-
-
+[Functional Programming]()
