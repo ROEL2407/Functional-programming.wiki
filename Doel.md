@@ -1,1 +1,3 @@
 Het doel van dit project is kennis maken met het cleanen van data met javascript. Dit doe ik namelijk omdat ik de opleiding Communication en Multimedia Design volg aan de HvA. Hierbij ben ik nu beizg met de tech track. Hiervan is het uiteindelijke doel dat ik binnen 6 weken met javascript in de vorm van Functional Programming, code kan cleanen en vervolgens deze data kan visualiseren in een diagram met D3.
+
+Daarnaast is mijn persoonlijke doel ook om javascript meer te begrijpen zodat ik dit later als frontend developer kan gebruiken.
